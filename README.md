@@ -7,34 +7,41 @@
 📖 Observable, Reliable, Scalable AI<br/>
 📫 ysys143@wedatalab.com<br/>
 
-Observable, Reliable, Scalable AI System에 대해 고민하고 공부하고 있습니다.<br/>
-Alife2025에 다녀온 후 독립연구자가 되기 위해 공부 중입니다.<br/><br/>
+Observable, Reliable, Scalable AI System을 설계하고, LLM 에이전트와 사회적 복잡계의 교차점을 연구합니다.<br/><br/>
 
-(현) 위데이터랩 인공지능연구소 연구원 <br/>
-RAG 모니터링 솔루션 개발<br/>
-GPU Database 도입연구<br/>
-Python 데이터분석 강의 진행<br/>
-VectorDB/RAG 강의 진행<br/>
-바이브코딩 강의 진행<br/>
-AI 도입 관련 제안서 작성 및 컨설팅 진행<br/>
-한국인공지능데이터과학협회, 루나테이블, 엔터테크코리아 등에서 발표다수<br/>
+### Current
 
-<br/>
-2025.7 Google Professional Machine Learning Engineer<br/>
-2024.11 AWS Certified Cloud Practitioner<br/>
-2023.12 빅데이터분석기사 취득<br/>
-2023.10 SQL개발자 취득<br/>
-<br/>
-2024.12 ICT 이노베이션 빅테크 해커톤 우수상(허위뉴스 탐지 XAI 프로젝트 AURORA) 팀장 <br/>
-2024.9-10 NIPA-Google ML 부트캠프 협력 실무 프로젝트(3기)<br/>
-2024.7-10 Google Machine Learning Bootcamp 5기<br/>
-2024.8 Deep Learning Specialization Certification(Deeplearning.Ai)<br/>
-<br/>
-2019-2021 리츠메이칸대학 사회학연구과 석사과정 졸업<br/>
-2018-2020 중앙대학교 대학원 사회학과 석사과정 수료<br/>
-2012-2017 한국예술종합학교 영상이론과 졸업<br/>
-2012 한국과학영재학교 졸업<br/>
-<br/>
+- **위데이터랩 인공지능연구소 선임연구원** (2024.12 – 현재) — AI 에이전트, MCP 서버, RAG·LLM Observability 인프라, GPU 데이터베이스 연구
+- **서울대학교 CSNL 외부 연구 자문** (2026.03 – 현재) — AI 지식 시스템 및 자동화 실험 워크플로 자문
+
+### Selected Projects
+
+- [**pg_cuvs**](https://github.com/pg-cuvs/pg_cuvs) — PostgreSQL 인덱스 접근 방법 기반 GPU 벡터 검색 확장 (pgvector · NVIDIA cuVS)
+- [**cctrace**](https://github.com/WeDataLab-AI-Lab/cctrace) — Claude Code · Codex CLI 세션 OTLP 관찰성·비용 추적 플랫폼 ([Docs](https://wedatalab-ai-lab.github.io/cctrace/))
+- [**xsm**](https://github.com/ysys143/xsm) — 독립 코딩 에이전트 세션 간 메시지·협업 프로토콜 ([Site](https://ysys143.github.io/xsm/))
+- [**LightRAG**](https://github.com/HKUDS/LightRAG/pull/3103) — Apache AGE 없이 동작하는 PostgreSQL 네이티브 그래프 저장소(`PGTableGraphStorage`) 기여
+
+### Publications & Talks
+
+- **2026.12** 「AI과학자 시스템의 발전과 사회과학 연구 자동화의 (불)가능성」, 2026 한국사회학회 후기사회학대회 (2026.12.18) · [Zenodo Preprint (DOI)](https://doi.org/10.5281/zenodo.25120122)
+- **2026.11** *pg_cuvs: GPU Vector Search as a PostgreSQL Index Access Method*, PGConf.Asia 2026 (Hong Kong, 2026.11.18) · [Talk](https://pgconf.asia/EN/2026/proposals/?id=e6900fd2-1ccd-4735-9116-7bd5c8dda914) · [Write-up](https://jaesolshin.com/posts/pg-cuvs-pgconf-asia-2026/)
+- **2026.07 / 10** *Formalizing AI Scientist Systems* (CAISc 2026 Accepted) · [OpenReview](https://openreview.net/forum?id=ItSw72nR4c) · [Zenodo Preprint (DOI)](https://doi.org/10.5281/zenodo.23633018)
+- 전체 발표·세미나·강연 목록: [jaesolshin.com/ko/profile](https://jaesolshin.com/ko/profile/)
+
+### Certifications & Awards
+
+- **2025.07** Google Professional Machine Learning Engineer
+- **2024.12** ICT 이노베이션 빅테크 해커톤 우수상 (허위뉴스 탐지 XAI 프로젝트 AURORA, 팀장)
+- **2024.11** AWS Certified Cloud Practitioner
+- **2023.12** 빅데이터분석기사 · **2023.10** SQL개발자(SQLD)
+- **2024.07–10** Google Machine Learning Bootcamp 5기 · NIPA-Google 협력 실무 프로젝트 3기
+
+### Education
+
+- **2019–2021** 리츠메이칸대학 사회학연구과 석사과정 졸업
+- **2018–2020** 중앙대학교 대학원 사회학과 석사과정 수료
+- **2012–2017** 한국예술종합학교 영상원 영상이론과 예술사 졸업
+- **2012** 한국과학영재학교 졸업
 
 <br/><br/>
 
